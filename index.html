@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OneDrive x Copilot Priority Pathfinder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>✨ OneDrive x Copilot Priority Pathfinder</h1>
+
+        <!-- Always Visible Section -->
+        <div id="always-visible">
+            <div class="mission-section" id="mission-content">
+                <!-- Mission will be loaded here by JavaScript -->
+            </div>
+
+            <div class="maturity-scale">
+                <div class="maturity-scale-header">Our Maturity Journey</div>
+                <div id="maturity-scale-content">
+                    <!-- Maturity scale will be loaded here by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Intro Section (hide after game starts) -->
+        <div id="intro">
+            <div class="instructions-section">
+                <p>Explore our OneDrive × Copilot priorities for CY26 H1 by selecting a path through our opportunities. Each choice reveals where we are today and where we're heading on our capability maturity journey.</p>
+                <button class="big-button" onclick="startGame()">Explore CY26 H1 Priorities</button>
+            </div>
+        </div>
+
+        <!-- Game Section -->
+        <div id="game">
+            <div id="steps"></div>
+
+            <div class="controls">
+                <button class="secondary-btn" onclick="clearHistory()">Clear history</button>
+                <button class="primary-btn" onclick="resetScenario()">Explore another priority</button>
+            </div>
+
+            <div class="history" id="history-section" style="display:none;">
+                <h3>Recent Explorations</h3>
+                <div id="history-list"></div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="game.js"></script>
+</body>
+</html>

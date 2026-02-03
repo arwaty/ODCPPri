@@ -1,0 +1,912 @@
+{
+  "spec": {
+    "mission": "**MISSION: Make Copilot indispensable in OneDrive and make OneDrive content indispensable in Copilot so customers can achieve more with AI over their files and photos, wherever they are across OD, Copilot, and M365.**",
+    "goals": "",
+    "maturity_scale": {
+      "absent": [
+        "No meaningful presence of the capability",
+        "**Example:** No Files AI skills in OneDrive Mobile"
+      ],
+      "foundational": [
+        "Capability is present but not engaging/impactful in market",
+        "**Example:** Skills in OD Web like Summarize, Compare files"
+      ],
+      "effective": [
+        "Capability is present, engaging, and driving user + biz impact",
+        "**Example:** Researcher agent"
+      ],
+      "best-in-class": [
+        "Industry‑leading or at par with the best in the market",
+        "**Example:** Teams Meeting Recap"
+      ]
+    },
+    "priorities": [
+      {
+        "label": "Files on OD Web - Commercial",
+        "current": "foundational",
+        "future": "best-in-class",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Files value"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Files on OD Web - Consumer",
+        "current": "foundational",
+        "future": "effective",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Files value"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Files on OD Mobile - Commercial",
+        "current": "absent",
+        "future": "foundational",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Files value"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Files on OD Mobile - Consumer",
+        "current": "absent",
+        "future": "foundational",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Files value"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Files on OD Sync (Windows) - Commercial",
+        "current": "foundational",
+        "future": "effective",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Files value"
+        ],
+        "notes": "Windows"
+      },
+      {
+        "label": "Files on OD Sync (Windows) - Consumer",
+        "current": "foundational",
+        "future": "effective",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Files value"
+        ],
+        "notes": "Windows"
+      },
+      {
+        "label": "Files on OD Sync (Mac) - Commercial",
+        "current": "absent",
+        "future": "foundational",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Files value"
+        ],
+        "notes": "Mac"
+      },
+      {
+        "label": "Files on OD Sync (Mac) - Consumer",
+        "current": "absent",
+        "future": "foundational",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Files value"
+        ],
+        "notes": "Mac"
+      },
+      {
+        "label": "Files on Document Libraries - Commercial",
+        "current": "foundational",
+        "future": "effective",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Files value"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Photos on All Endpoints - Commercial",
+        "current": "absent",
+        "future": "absent",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Photos value"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Photos on OD Web - Consumer (OD4)",
+        "current": "foundational",
+        "future": "best-in-class",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Photos value"
+        ],
+        "notes": "OD4"
+      },
+      {
+        "label": "Photos on OD Mobile - Consumer",
+        "current": "foundational",
+        "future": "best-in-class",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Photos value"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Photos on OD Sync (Windows) - Consumer (non‑OD4 / File Explorer)",
+        "current": "foundational",
+        "future": "foundational",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Photos value"
+        ],
+        "notes": "Windows"
+      },
+      {
+        "label": "Photos on OD Sync (Mac) - Consumer",
+        "current": "absent",
+        "future": "foundational",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Photos value"
+        ],
+        "notes": "Mac"
+      },
+      {
+        "label": "Catalyst (M365 Copilot) for OD Files",
+        "current": "absent",
+        "future": "best-in-class",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Catalyst Integration"
+        ],
+        "notes": "M365 Copilot"
+      },
+      {
+        "label": "Catalyst (MAI Copilot) for OD Files",
+        "current": "absent",
+        "future": "absent",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Catalyst Integration"
+        ],
+        "notes": "MAI Copilot"
+      },
+      {
+        "label": "Catalyst (M365 Copilot) for OD Photos",
+        "current": "absent",
+        "future": "absent",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Catalyst Integration"
+        ],
+        "notes": "M365 Copilot"
+      },
+      {
+        "label": "Catalyst (MAI Copilot) for OD Photos",
+        "current": "absent",
+        "future": "best-in-class",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "Catalyst Integration"
+        ],
+        "notes": "MAI Copilot"
+      },
+      {
+        "label": "RAG Quality & Search for OneDrive - Commercial",
+        "current": "foundational",
+        "future": "best-in-class",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "RAG Quality and Search"
+        ],
+        "notes": null
+      },
+      {
+        "label": "RAG Quality & Search for OneDrive Consumer Photos",
+        "current": "effective",
+        "future": "best-in-class",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "RAG Quality and Search"
+        ],
+        "notes": null
+      },
+      {
+        "label": "RAG Quality & Search for Document Libraries",
+        "current": "foundational",
+        "future": "best-in-class",
+        "category_path": [
+          "AI Impact Priorities",
+          "AI Impact Within OneDrive (OD) Apps",
+          "RAG Quality and Search"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Files on M365 Copilot - Commercial",
+        "current": "absent",
+        "future": "best-in-class",
+        "category_path": [
+          "AI Impact Priorities",
+          "Files / Photos AI Impact Within Copilot App Surfaces",
+          "Files"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Files on M365 Copilot - Consumer",
+        "current": "absent",
+        "future": "foundational",
+        "category_path": [
+          "AI Impact Priorities",
+          "Files / Photos AI Impact Within Copilot App Surfaces",
+          "Files"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Files on MAI Copilot",
+        "current": "absent",
+        "future": "foundational",
+        "category_path": [
+          "AI Impact Priorities",
+          "Files / Photos AI Impact Within Copilot App Surfaces",
+          "Files"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Photos on M365 Copilot",
+        "current": "foundational",
+        "future": "foundational",
+        "category_path": [
+          "AI Impact Priorities",
+          "Files / Photos AI Impact Within Copilot App Surfaces",
+          "Photos"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Photos on MAI Copilot",
+        "current": "absent",
+        "future": "effective",
+        "category_path": [
+          "AI Impact Priorities",
+          "Files / Photos AI Impact Within Copilot App Surfaces",
+          "Photos"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Apps with M365 Copilot - Commercial",
+        "current": "foundational",
+        "future": "effective",
+        "category_path": [
+          "AI Impact Priorities",
+          "Files / Photos AI Impact Within M365 App Surfaces"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Apps with M365 Copilot - Consumer",
+        "current": "absent",
+        "future": "foundational",
+        "category_path": [
+          "AI Impact Priorities",
+          "Files / Photos AI Impact Within M365 App Surfaces"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Apps with MAI Copilot",
+        "current": "absent",
+        "future": "unknown",
+        "category_path": [
+          "AI Impact Priorities",
+          "Files / Photos AI Impact Within M365 App Surfaces"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Evals",
+        "current": "foundational",
+        "future": "best-in-class",
+        "category_path": [
+          "AI Impact Priorities",
+          "How We Work"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Thumbs / OCV",
+        "current": "effective",
+        "future": "best-in-class",
+        "category_path": [
+          "AI Impact Priorities",
+          "How We Work"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Customer Connection",
+        "current": "foundational",
+        "future": "best-in-class",
+        "category_path": [
+          "AI Impact Priorities",
+          "How We Work"
+        ],
+        "notes": null
+      },
+      {
+        "label": "Prototyping",
+        "current": "effective",
+        "future": "best-in-class",
+        "category_path": [
+          "AI Impact Priorities",
+          "How We Work"
+        ],
+        "notes": null
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "selections": {
+        "content_type": "files",
+        "surface": "onedrive",
+        "endpoint": "OD Web",
+        "audience": "commercial"
+      },
+      "actual_priority": "best-in-class",
+      "current": "foundational",
+      "label": "Files on OD Web - Commercial",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Files value"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "files",
+        "surface": "onedrive",
+        "endpoint": "OD Web",
+        "audience": "consumer"
+      },
+      "actual_priority": "effective",
+      "current": "foundational",
+      "label": "Files on OD Web - Consumer",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Files value"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "files",
+        "surface": "onedrive",
+        "endpoint": "OD Mobile",
+        "audience": "commercial"
+      },
+      "actual_priority": "foundational",
+      "current": "absent",
+      "label": "Files on OD Mobile - Commercial",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Files value"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "files",
+        "surface": "onedrive",
+        "endpoint": "OD Mobile",
+        "audience": "consumer"
+      },
+      "actual_priority": "foundational",
+      "current": "absent",
+      "label": "Files on OD Mobile - Consumer",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Files value"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "files",
+        "surface": "onedrive",
+        "endpoint": "OD Sync (Windows)",
+        "audience": "commercial"
+      },
+      "actual_priority": "effective",
+      "current": "foundational",
+      "label": "Files on OD Sync (Windows) - Commercial",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Files value"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "files",
+        "surface": "onedrive",
+        "endpoint": "OD Sync (Windows)",
+        "audience": "consumer"
+      },
+      "actual_priority": "effective",
+      "current": "foundational",
+      "label": "Files on OD Sync (Windows) - Consumer",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Files value"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "files",
+        "surface": "onedrive",
+        "endpoint": "OD Sync (Mac)",
+        "audience": "commercial"
+      },
+      "actual_priority": "foundational",
+      "current": "absent",
+      "label": "Files on OD Sync (Mac) - Commercial",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Files value"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "files",
+        "surface": "onedrive",
+        "endpoint": "OD Sync (Mac)",
+        "audience": "consumer"
+      },
+      "actual_priority": "foundational",
+      "current": "absent",
+      "label": "Files on OD Sync (Mac) - Consumer",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Files value"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "files",
+        "surface": "onedrive",
+        "endpoint": "Document Libraries",
+        "audience": "commercial"
+      },
+      "actual_priority": "effective",
+      "current": "foundational",
+      "label": "Files on Document Libraries - Commercial",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Files value"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "photos",
+        "surface": "onedrive",
+        "endpoint": "All Endpoints",
+        "audience": "commercial"
+      },
+      "actual_priority": "absent",
+      "current": "absent",
+      "label": "Photos on All Endpoints - Commercial",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Photos value"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "photos",
+        "surface": "onedrive",
+        "endpoint": "OD Web",
+        "audience": "consumer"
+      },
+      "actual_priority": "best-in-class",
+      "current": "foundational",
+      "label": "Photos on OD Web - Consumer (OD4)",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Photos value"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "photos",
+        "surface": "onedrive",
+        "endpoint": "OD Mobile",
+        "audience": "consumer"
+      },
+      "actual_priority": "best-in-class",
+      "current": "foundational",
+      "label": "Photos on OD Mobile - Consumer",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Photos value"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "photos",
+        "surface": "onedrive",
+        "endpoint": "OD Sync (Windows)",
+        "audience": "consumer"
+      },
+      "actual_priority": "foundational",
+      "current": "foundational",
+      "label": "Photos on OD Sync (Windows) - Consumer (non‑OD4 / File Explorer)",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Photos value"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "photos",
+        "surface": "onedrive",
+        "endpoint": "OD Sync (Mac)",
+        "audience": "consumer"
+      },
+      "actual_priority": "foundational",
+      "current": "absent",
+      "label": "Photos on OD Sync (Mac) - Consumer",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Photos value"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "other",
+        "surface": "onedrive",
+        "endpoint": "n/a",
+        "audience": "n/a"
+      },
+      "actual_priority": "best-in-class",
+      "current": "absent",
+      "label": "Catalyst (M365 Copilot) for OD Files",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Catalyst Integration"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "other",
+        "surface": "onedrive",
+        "endpoint": "n/a",
+        "audience": "n/a"
+      },
+      "actual_priority": "absent",
+      "current": "absent",
+      "label": "Catalyst (MAI Copilot) for OD Files",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Catalyst Integration"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "other",
+        "surface": "onedrive",
+        "endpoint": "n/a",
+        "audience": "n/a"
+      },
+      "actual_priority": "absent",
+      "current": "absent",
+      "label": "Catalyst (M365 Copilot) for OD Photos",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Catalyst Integration"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "other",
+        "surface": "onedrive",
+        "endpoint": "n/a",
+        "audience": "n/a"
+      },
+      "actual_priority": "best-in-class",
+      "current": "absent",
+      "label": "Catalyst (MAI Copilot) for OD Photos",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "Catalyst Integration"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "search_quality",
+        "surface": "onedrive",
+        "audience": "commercial"
+      },
+      "actual_priority": "best-in-class",
+      "current": "foundational",
+      "label": "RAG Quality & Search for OneDrive - Commercial",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "RAG Quality and Search"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "search_quality",
+        "surface": "onedrive",
+        "audience": "consumer"
+      },
+      "actual_priority": "best-in-class",
+      "current": "effective",
+      "label": "RAG Quality & Search for OneDrive Consumer Photos",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "RAG Quality and Search"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "search_quality",
+        "surface": "onedrive",
+        "audience": "n/a"
+      },
+      "actual_priority": "best-in-class",
+      "current": "foundational",
+      "label": "RAG Quality & Search for Document Libraries",
+      "category_path": [
+        "AI Impact Priorities",
+        "AI Impact Within OneDrive (OD) Apps",
+        "RAG Quality and Search"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "files",
+        "surface": "copilot",
+        "endpoint": "M365 Copilot",
+        "audience": "commercial"
+      },
+      "actual_priority": "best-in-class",
+      "current": "absent",
+      "label": "Files on M365 Copilot - Commercial",
+      "category_path": [
+        "AI Impact Priorities",
+        "Files / Photos AI Impact Within Copilot App Surfaces",
+        "Files"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "files",
+        "surface": "copilot",
+        "endpoint": "M365 Copilot",
+        "audience": "consumer"
+      },
+      "actual_priority": "foundational",
+      "current": "absent",
+      "label": "Files on M365 Copilot - Consumer",
+      "category_path": [
+        "AI Impact Priorities",
+        "Files / Photos AI Impact Within Copilot App Surfaces",
+        "Files"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "files",
+        "surface": "copilot",
+        "endpoint": "MAI Copilot",
+        "audience": "n/a"
+      },
+      "actual_priority": "foundational",
+      "current": "absent",
+      "label": "Files on MAI Copilot",
+      "category_path": [
+        "AI Impact Priorities",
+        "Files / Photos AI Impact Within Copilot App Surfaces",
+        "Files"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "photos",
+        "surface": "copilot",
+        "endpoint": "M365 Copilot",
+        "audience": "n/a"
+      },
+      "actual_priority": "foundational",
+      "current": "foundational",
+      "label": "Photos on M365 Copilot",
+      "category_path": [
+        "AI Impact Priorities",
+        "Files / Photos AI Impact Within Copilot App Surfaces",
+        "Photos"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "photos",
+        "surface": "copilot",
+        "endpoint": "MAI Copilot",
+        "audience": "n/a"
+      },
+      "actual_priority": "effective",
+      "current": "absent",
+      "label": "Photos on MAI Copilot",
+      "category_path": [
+        "AI Impact Priorities",
+        "Files / Photos AI Impact Within Copilot App Surfaces",
+        "Photos"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "other",
+        "surface": "m365_apps",
+        "endpoint": "n/a",
+        "audience": "commercial"
+      },
+      "actual_priority": "effective",
+      "current": "foundational",
+      "label": "Apps with M365 Copilot - Commercial",
+      "category_path": [
+        "AI Impact Priorities",
+        "Files / Photos AI Impact Within M365 App Surfaces"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "other",
+        "surface": "m365_apps",
+        "endpoint": "n/a",
+        "audience": "consumer"
+      },
+      "actual_priority": "foundational",
+      "current": "absent",
+      "label": "Apps with M365 Copilot - Consumer",
+      "category_path": [
+        "AI Impact Priorities",
+        "Files / Photos AI Impact Within M365 App Surfaces"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "other",
+        "surface": "m365_apps",
+        "endpoint": "n/a",
+        "audience": "n/a"
+      },
+      "actual_priority": "unknown",
+      "current": "absent",
+      "label": "Apps with MAI Copilot",
+      "category_path": [
+        "AI Impact Priorities",
+        "Files / Photos AI Impact Within M365 App Surfaces"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "other",
+        "surface": "our_team",
+        "endpoint": "n/a",
+        "audience": "n/a",
+        "how_we_work": "Evals"
+      },
+      "actual_priority": "best-in-class",
+      "current": "foundational",
+      "label": "Evals",
+      "category_path": [
+        "AI Impact Priorities",
+        "How We Work"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "other",
+        "surface": "our_team",
+        "endpoint": "n/a",
+        "audience": "n/a",
+        "how_we_work": "Thumbs / OCV"
+      },
+      "actual_priority": "best-in-class",
+      "current": "effective",
+      "label": "Thumbs / OCV",
+      "category_path": [
+        "AI Impact Priorities",
+        "How We Work"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "other",
+        "surface": "our_team",
+        "endpoint": "n/a",
+        "audience": "n/a",
+        "how_we_work": "Customer Connection"
+      },
+      "actual_priority": "best-in-class",
+      "current": "foundational",
+      "label": "Customer Connection",
+      "category_path": [
+        "AI Impact Priorities",
+        "How We Work"
+      ]
+    },
+    {
+      "selections": {
+        "content_type": "other",
+        "surface": "our_team",
+        "endpoint": "n/a",
+        "audience": "n/a",
+        "how_we_work": "Prototyping"
+      },
+      "actual_priority": "best-in-class",
+      "current": "effective",
+      "label": "Prototyping",
+      "category_path": [
+        "AI Impact Priorities",
+        "How We Work"
+      ]
+    }
+  ],
+  "dimensions": [
+    "surface",
+    "endpoint",
+    "content_type",
+    "audience"
+  ]
+}
